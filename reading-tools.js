@@ -112,3 +112,71 @@ lineSpacingSelect.addEventListener("change", applyReadingComfort);
 readingWidthSelect.addEventListener("change", applyReadingComfort);
 
 applyReadingComfort();
+
+const preferencesKey = "neuroflow-preferences-v1";
+
+function saveReadingPreferences() {
+    try {
+        localStorage.setItem(preferencesKey, JSON.stringify({
+            fontSize: fontSizeSelect.value,
+            lineSpacing: lineSpacingSelect.value,
+            readingWidth: readingWidthSelect.value,
+            focusMode: document.body.classList.contains("focus-mode")
+        }));
+    } catch {
+        return;
+    }
+}
+
+function restoreSelect(select, value) {
+    if ([...select.options].some(option => option.value === value)) {
+        select.value = value;
+    }
+}
+
+function loadReadingPreferences() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(preferencesKey));
+
+        if (!saved) return;
+
+        restoreSelect(fontSizeSelect, saved.fontSize);
+        restoreSelect(lineSpacingSelect, saved.lineSpacing);
+        restoreSelect(readingWidthSelect, saved.readingWidth);
+
+        setFocusMode(saved.focusMode === true);
+        applyFontSize();
+        applyReadingComfort();
+    } catch {
+        return;
+    }
+}
+
+readingToolbar.addEventListener("change", saveReadingPreferences);
+focusToggle.addEventListener("click", saveReadingPreferences);
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        saveReadingPreferences();
+    }
+});
+
+const resetPreferences = document.createElement("button");
+resetPreferences.id = "resetPreferences";
+resetPreferences.type = "button";
+resetPreferences.textContent = "Reset settings";
+
+readingToolbar.appendChild(resetPreferences);
+
+resetPreferences.addEventListener("click", () => {
+    fontSizeSelect.value = "17";
+    lineSpacingSelect.value = "1.95";
+    readingWidthSelect.value = "800";
+
+    setFocusMode(false);
+    applyFontSize();
+    applyReadingComfort();
+    saveReadingPreferences();
+});
+
+loadReadingPreferences();
