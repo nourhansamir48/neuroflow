@@ -65,3 +65,25 @@ body.focus-mode .reading-layout {
 .reading-article .takeaway > p:last-child {
     font-size: calc(var(--reading-font-size) + 3px);
 }
+
+.reading-article {
+    --reading-line-height: 1.95;
+    --reading-width: 800px;
+    max-width: var(--reading-width);
+    margin-inline: auto;
+}
+
+.reading-article .chapter-content,
+.reading-article .chapter-introduction {
+    line-height: var(--reading-line-height);
+}
+
+@media (max-width: 600px) {
+    .reading-toolbar {
+        justify-content: flex-start;
+    }
+
+    .reading-toolbar label {
+        flex-wrap: wrap;
+    }
+}

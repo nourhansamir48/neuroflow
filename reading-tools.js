@@ -73,3 +73,42 @@ function applyFontSize() {
 
 fontSizeSelect.addEventListener("change", applyFontSize);
 applyFontSize();
+
+const lineSpacingSelect = createReadingSelect(
+    "lineSpacingSelect",
+    "Spacing",
+    [
+        ["1.65", "Compact"],
+        ["1.95", "Comfortable"],
+        ["2.3", "Relaxed"]
+    ],
+    "1.95"
+);
+
+const readingWidthSelect = createReadingSelect(
+    "readingWidthSelect",
+    "Width",
+    [
+        ["520", "Narrow"],
+        ["660", "Balanced"],
+        ["800", "Wide"]
+    ],
+    "800"
+);
+
+function applyReadingComfort() {
+    readingArticle.style.setProperty(
+        "--reading-line-height",
+        lineSpacingSelect.value
+    );
+
+    readingArticle.style.setProperty(
+        "--reading-width",
+        `${readingWidthSelect.value}px`
+    );
+}
+
+lineSpacingSelect.addEventListener("change", applyReadingComfort);
+readingWidthSelect.addEventListener("change", applyReadingComfort);
+
+applyReadingComfort();
