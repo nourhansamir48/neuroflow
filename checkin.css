@@ -1,0 +1,51 @@
+.checkin-panel {
+    margin-top: 45px;
+    padding: 28px;
+    background: #DFE5D7;
+    color: #303C32;
+    border-radius: 18px;
+}
+
+.checkin-panel h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 15px 0 24px;
+}
+
+.checkin-panel form {
+    display: grid;
+    gap: 14px;
+}
+
+.checkin-panel select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B8C3B0;
+    border-radius: 10px;
+    background: #F7F5EF;
+    color: #303C32;
+    font: inherit;
+}
+
+.checkin-panel label {
+    font-size: 14px;
+}
+
+.checkin-panel button {
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#checkinStatus {
+    margin-block: 15px;
+}
+
+.checkin-panel small {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+body.focus-mode .checkin-panel {
+    display: none;
+}
