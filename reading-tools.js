@@ -29,3 +29,47 @@ document.addEventListener("keydown", event => {
 });
 
 setFocusMode(false);
+
+const readingArticle = document.querySelector(".reading-article");
+
+function createReadingSelect(id, labelText, options, defaultValue) {
+    const label = document.createElement("label");
+    const select = document.createElement("select");
+
+    label.textContent = labelText;
+    select.id = id;
+
+    options.forEach(([value, text]) => {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = text;
+        select.appendChild(option);
+    });
+
+    select.value = defaultValue;
+    label.appendChild(select);
+    readingToolbar.appendChild(label);
+
+    return select;
+}
+
+const fontSizeSelect = createReadingSelect(
+    "fontSizeSelect",
+    "Text size",
+    [
+        ["17", "Standard"],
+        ["20", "Large"],
+        ["23", "Extra large"]
+    ],
+    "17"
+);
+
+function applyFontSize() {
+    readingArticle.style.setProperty(
+        "--reading-font-size",
+        `${fontSizeSelect.value}px`
+    );
+}
+
+fontSizeSelect.addEventListener("change", applyFontSize);
+applyFontSize();
