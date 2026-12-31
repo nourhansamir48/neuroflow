@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuroflow | Reading Workspace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="workspace.css">
+    <script src="workspace.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#readingContent">Skip to reading</a>
+
+    <header class="workspace-header container">
+        <a href="index.html" class="logo" aria-label="Neuroflow home">
+            <span class="logo-mark" aria-hidden="true">✳</span>
+            <span>Neuroflow</span>
+        </a>
+
+        <span class="workspace-label">Reading workspace</span>
+
+        <a href="index.html" class="text-link">
+            Exit workspace ↗
+        </a>
+    </header>
+
+    <main class="reading-layout container">
+
+        <aside class="reading-sidebar">
+
+            <p class="eyebrow">Your reading journey</p>
+
+            <h2>The learning mind</h2>
+
+            <p class="sidebar-description">
+                Explore how we process, understand,
+                and interact with information.
+            </p>
+
+            <div class="progress-section">
+                <div class="progress-heading">
+                    <span>Your progress</span>
+                    <span id="progressPercentage">0%</span>
+                </div>
+
+                <progress id="readingProgress" value="0" max="100"
+                          aria-label="Reading progress">
+                </progress>
+
+                <p id="progressText" aria-live="polite">
+                    0 of 5 chapters completed
+                </p>
+            </div>
+
+            <nav id="chapterList"
+                 class="chapter-list"
+                 aria-label="Reading chapters">
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Every step counts. Take your time.</p>
+
+                <button id="resetProgress" class="reset-button">
+                    Reset progress
+                </button>
+            </div>
+
+        </aside>
+
+        <section class="reading-panel" id="readingContent">
+
+            <div class="reading-top">
+                <p class="eyebrow" id="chapterNumber"></p>
+                <span class="reading-time" id="readingTime"></span>
+            </div>
+
+            <article class="reading-article">
+                <h1 id="chapterTitle" tabindex="-1"></h1>
+
+                <p class="chapter-introduction"
+                   id="chapterIntroduction">
+                </p>
+
+                <div class="chapter-content" id="chapterContent">
+                </div>
+
+                <div class="takeaway">
+                    <p class="eyebrow">Key takeaway</p>
+                    <p id="chapterTakeaway"></p>
+                </div>
+            </article>
+
+            <div class="reading-navigation">
+                <button class="secondary-button" id="previousButton">
+                    ← Previous
+                </button>
+
+                <button class="button" id="completeButton">
+                    Complete &amp; continue →
+                </button>
+            </div>
+
+            <p class="completion-message"
+               id="completionMessage"
+               role="status">
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="reading-footer container">
+        <span>Neuroflow — Made for the way you learn.</span>
+        <span>Progress is stored in this browser.</span>
+    </footer>
+
+</body>
+</html>
