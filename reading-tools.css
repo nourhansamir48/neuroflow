@@ -1,0 +1,35 @@
+.reading-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.reading-toolbar button {
+    padding: 10px 18px;
+    border: 1px solid #B8C3B0;
+    border-radius: 30px;
+    background: transparent;
+    color: #303C32;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.reading-toolbar button:hover,
+.reading-toolbar button[aria-pressed="true"] {
+    background: #DFE5D7;
+}
+
+body.focus-mode .reading-sidebar,
+body.focus-mode .workspace-label,
+body.focus-mode .reading-footer {
+    display: none;
+}
+
+body.focus-mode .reading-layout {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 900px;
+    margin-inline: auto;
+}
