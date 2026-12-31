@@ -1,0 +1,39 @@
+.extra-panel {
+    margin-top: 32px;
+}
+
+.extra-panel p {
+    margin-block: 12px;
+    line-height: 1.7;
+}
+
+.extra-panel button {
+    margin: 8px 6px 8px 0;
+    cursor: pointer;
+}
+
+.extra-panel button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#reactionTarget {
+    display: block;
+    width: 100%;
+    min-height: 130px;
+    border: 0;
+    border-radius: 14px;
+    background: #C9C5BA;
+    color: #303C32;
+    font: inherit;
+    font-size: 22px;
+}
+
+#reactionTarget.ready {
+    background: #52634A;
+    color: white;
+}
+
+body.focus-mode .extra-panel {
+    display: none;
+}
