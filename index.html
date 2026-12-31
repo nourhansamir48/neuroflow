@@ -1,248 +1,235 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="NeuroFlow is a cognitive science-inspired adaptive workspace for reading and learning.">
-    <title>NeuroFlow — Find Your Flow</title>
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Neuroflow is a cognitive science-inspired adaptive workspace for reading and learning."
+    />
+    <title>Neuroflow</title>
+    <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
-</head>
-<body>
-
+  </head>
+  <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header container">
-        <a href="index.html" class="logo" aria-label="NeuroFlow home">
-            <span class="logo-mark" aria-hidden="true">✳</span>
-            <span>neuroflow.</span>
+      <a href="index.html" class="logo" aria-label="Neuroflow home">
+        <span class="logo-mark" aria-hidden="true">✳</span>
+        <span>Neuroflow</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="#approach">Our approach</a>
+        <a href="#about">About</a>
+        <a href="#workspace" class="button button-small">
+          Explore workspace <span aria-hidden="true">↗</span>
         </a>
-
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false"
-                aria-controls="navigation">
-            <span></span>
-            <span></span>
-        </button>
-
-        <nav class="navigation" id="navigation" aria-label="Main navigation">
-            <a href="#approach">Our approach</a>
-            <a href="#about">About</a>
-            <a href="#workspace" class="button button-small">
-                Explore workspace <span aria-hidden="true">↗</span>
-            </a>
-        </nav>
+      </nav>
     </header>
 
     <main id="main-content">
+      <section class="hero container">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot"></span>
+            A space for your mind
+          </p>
 
-        <section class="hero container">
-            <div class="hero-content">
-                <p class="eyebrow">
-                    <span class="status-dot"></span>
-                    A space for your mind
-                </p>
+          <h1>
+            Make room<br />
+            for better<br />
+            <em>learning.</em>
+          </h1>
 
-                <h1>
-                    Make room<br>
-                    for better<br>
-                    <em>learning.</em>
-                </h1>
+          <p class="hero-description">
+            A thoughtful digital space that adapts to your preferences,
+            feedback, and pace. Less distraction, more room to learn.
+          </p>
 
-                <p class="hero-description">
-                    A thoughtful digital space that adapts to
-                    your preferences, feedback, and pace.
-                    Less distraction, more room to learn.
-                </p>
+          <div class="hero-actions">
+            <a href="#workspace" class="button">
+              Find your flow <span aria-hidden="true">→</span>
+            </a>
 
-                <div class="hero-actions">
-                    <a href="#workspace" class="button">
-                        Find your flow <span aria-hidden="true">→</span>
-                    </a>
+            <a href="#approach" class="text-link"> Discover our approach </a>
+          </div>
 
-                    <a href="#approach" class="text-link">
-                        Discover our approach
-                    </a>
-                </div>
+          <p class="hero-note">
+            Designed around you, not the other way around.
+          </p>
+        </div>
 
-                <p class="hero-note">
-                    Designed around you, not the other way around.
-                </p>
-            </div>
+        <div class="hero-visual">
+          <div class="artwork">
+            <svg id="flowArt" viewBox="0 0 400 400" aria-hidden="true">
+              <g id="flowLines"></g>
+              <circle cx="200" cy="200" r="35" fill="#F7F5EF" />
+              <circle cx="200" cy="200" r="12" fill="#758467" />
+            </svg>
 
-            <div class="hero-visual">
-                <div class="artwork">
-                    <svg id="flowArt" viewBox="0 0 400 400"
-                         aria-hidden="true">
-                        <g id="flowLines"></g>
-                        <circle cx="200" cy="200" r="35"
-                                fill="#F7F5EF"/>
-                        <circle cx="200" cy="200" r="12"
-                                fill="#758467"/>
-                    </svg>
+            <span class="art-label art-label-top">FIG. 01</span>
+            <span class="art-label art-label-bottom">
+              THE ART OF ADAPTATION
+            </span>
+          </div>
 
-                    <span class="art-label art-label-top">FIG. 01</span>
-                    <span class="art-label art-label-bottom">
-                        THE ART OF ADAPTATION
-                    </span>
-                </div>
+          <div class="visual-caption">
+            <span>Balance</span>
+            <span class="caption-dot"></span>
+            <span>Clarity</span>
+            <span class="caption-dot"></span>
+            <span>Flow</span>
+          </div>
+        </div>
+      </section>
 
-                <div class="visual-caption">
-                    <span>Balance</span>
-                    <span class="caption-dot"></span>
-                    <span>Clarity</span>
-                    <span class="caption-dot"></span>
-                    <span>Flow</span>
-                </div>
-            </div>
-        </section>
+      <section
+        class="principles container"
+        id="approach"
+        aria-label="Our guiding principles"
+      >
+        <article class="principle">
+          <div class="principle-top">
+            <span class="number">01</span>
+            <span class="principle-icon" aria-hidden="true">◎</span>
+          </div>
+          <h2>Cognitive load</h2>
+          <p>
+            Break complex information into smaller, more manageable sections.
+          </p>
+        </article>
 
-        <section class="principles container" id="approach"
-                 aria-label="Our guiding principles">
+        <article class="principle">
+          <div class="principle-top">
+            <span class="number">02</span>
+            <span class="principle-icon" aria-hidden="true">⊙</span>
+          </div>
+          <h2>Attention</h2>
+          <p>
+            Reduce unnecessary distractions and create space for what matters.
+          </p>
+        </article>
 
-            <article class="principle">
-                <div class="principle-top">
-                    <span class="number">01</span>
-                    <span class="principle-icon" aria-hidden="true">◎</span>
-                </div>
-                <h2>Cognitive load</h2>
-                <p>
-                    Break complex information into smaller,
-                    more manageable sections.
-                </p>
-            </article>
+        <article class="principle">
+          <div class="principle-top">
+            <span class="number">03</span>
+            <span class="principle-icon" aria-hidden="true">≋</span>
+          </div>
+          <h2>Working memory</h2>
+          <p>
+            Explore information one meaningful section at a time, at your own
+            pace.
+          </p>
+        </article>
+      </section>
 
-            <article class="principle">
-                <div class="principle-top">
-                    <span class="number">02</span>
-                    <span class="principle-icon" aria-hidden="true">⊙</span>
-                </div>
-                <h2>Attention</h2>
-                <p>
-                    Reduce unnecessary distractions and
-                    create space for what matters.
-                </p>
-            </article>
+      <section class="workspace-section" id="workspace">
+        <div class="container workspace-inner">
+          <div class="workspace-intro">
+            <p class="eyebrow">Your personal workspace</p>
 
-            <article class="principle">
-                <div class="principle-top">
-                    <span class="number">03</span>
-                    <span class="principle-icon" aria-hidden="true">≋</span>
-                </div>
-                <h2>Working memory</h2>
-                <p>
-                    Explore information one meaningful
-                    section at a time, at your own pace.
-                </p>
-            </article>
-
-        </section>
-
-        <section class="workspace-section" id="workspace">
-            <div class="container workspace-inner">
-
-                <div class="workspace-intro">
-                    <p class="eyebrow">Your personal workspace</p>
-
-                    <h2>
-                        A little more space.<br>
-                        <em>A little less noise.</em>
-                    </h2>
-
-                    <p>
-                        Discover a more flexible way to interact
-                        with information through reading controls,
-                        focus tools, and personal feedback.
-                    </p>
-                </div>
-
-                <div class="workspace-features">
-                    <article class="feature">
-                        <span class="number">01</span>
-                        <div>
-                            <h3>Reading workspace</h3>
-                            <p>Read comfortably, at your own pace.</p>
-                        </div>
-                        <span class="feature-arrow" aria-hidden="true">↗</span>
-                    </article>
-
-                    <article class="feature">
-                        <span class="number">02</span>
-                        <div>
-                            <h3>Focus mode</h3>
-                            <p>Keep the essentials in view.</p>
-                        </div>
-                        <span class="feature-arrow" aria-hidden="true">↗</span>
-                    </article>
-
-                    <article class="feature">
-                        <span class="number">03</span>
-                        <div>
-                            <h3>Cognitive check-in</h3>
-                            <p>Reflect on how difficult a task feels.</p>
-                        </div>
-                        <span class="feature-arrow" aria-hidden="true">↗</span>
-                    </article>
-
-                    <article class="feature">
-                        <span class="number">04</span>
-                        <div>
-                            <h3>Personal insights</h3>
-                            <p>Explore your activity and feedback.</p>
-                        </div>
-                        <span class="feature-arrow" aria-hidden="true">↗</span>
-                    </article>
-
-                    <p class="development-note">
-                        Workspace features are currently in development.
-                    </p>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="about container" id="about">
-            <p class="eyebrow">Thoughtfully designed</p>
-
-            <h2>Inspired by science.<br>Guided by you.</h2>
+            <h2>
+              A little more space.<br />
+              <em>A little less noise.</em>
+            </h2>
 
             <p>
-                NeuroFlow explores the intersection of
-                cognitive science and human-computer interaction.
-                It aims to make digital learning experiences
-                more flexible through user-controlled adaptations.
+              Discover a more flexible way to interact with information through
+              reading controls, focus tools, and personal feedback.
             </p>
+          </div>
 
-            <div class="science-note">
-                <span class="science-icon" aria-hidden="true">i</span>
-                <div>
-                    <h3>A note on the science</h3>
-                    <p>
-                        NeuroFlow uses behavioral indicators and
-                        self-reported difficulty. It does not measure
-                        brain activity, infer neurological states,
-                        or diagnose cognitive conditions.
-                    </p>
-                </div>
-            </div>
-        </section>
+          <div class="workspace-features">
+            <article class="feature">
+              <span class="number">01</span>
+              <div>
+                <h3>Reading workspace</h3>
+                <p>Read comfortably, at your own pace.</p>
+              </div>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+            </article>
 
+            <article class="feature">
+              <span class="number">02</span>
+              <div>
+                <h3>Focus mode</h3>
+                <p>Keep the essentials in view.</p>
+              </div>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+            </article>
+
+            <article class="feature">
+              <span class="number">03</span>
+              <div>
+                <h3>Cognitive check-in</h3>
+                <p>Reflect on how difficult a task feels.</p>
+              </div>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+            </article>
+
+            <article class="feature">
+              <span class="number">04</span>
+              <div>
+                <h3>Personal insights</h3>
+                <p>Explore your activity and feedback.</p>
+              </div>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+            </article>
+
+            <p class="development-note">
+              Workspace features are currently in development.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about container" id="about">
+        <p class="eyebrow">Thoughtfully designed</p>
+
+        <h2>Inspired by science.<br />Guided by you.</h2>
+
+        <p>
+          Neuroflow explores the intersection of cognitive science and
+          human-computer interaction. It aims to make digital learning
+          experiences more flexible through user-controlled adaptations.
+        </p>
+
+        <div class="science-note">
+          <span class="science-icon" aria-hidden="true">i</span>
+          <div>
+            <h3>A note on the science</h3>
+            <p>
+              Neuroflow uses behavioral indicators and self-reported difficulty.
+              It does not measure brain activity, infer neurological states, or
+              diagnose cognitive conditions.
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer container">
-        <a href="index.html" class="logo">
-            <span class="logo-mark" aria-hidden="true">✳</span>
-            <span>neuroflow.</span>
-        </a>
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">✳</span>
+        <span>Neuroflow</span>
+      </a>
 
-        <p>Made for the way you learn.</p>
+      <p>Made for the way you learn.</p>
 
-        <a href="#main-content" class="text-link">
-            Back to top ↑
-        </a>
+      <a href="#main-content" class="text-link"> Back to top ↑ </a>
     </footer>
-
-</body>
+  </body>
 </html>
