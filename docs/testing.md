@@ -1,41 +1,29 @@
 # Testing Strategy
 
-## Objective
+## Framework
 
-Verify the functionality and reliability of Neuroflow
-through automated browser testing.
+Playwright with Chromium.
 
-## Test Coverage
+## Coverage
 
-The current suite contains 14 automated test cases.
+- Landing page: 6 tests
+- Reading workspace: 8 tests
+- Focus mode and reading controls: 8 tests
+- Cognitive check-in: 4 tests
+- Final adaptive features and privacy: 10 tests
 
-### Landing Page
-
-- Branding and page title
-- Main heading
-- Workspace navigation
-- SVG artwork
-- Mobile navigation
-- JavaScript runtime errors
-
-### Reading Workspace
-
-- Chapter rendering
-- Initial progress
-- Chapter completion
-- Previous chapter navigation
-- Progress persistence
-- Duplicate completion prevention
-- Progress reset
-- Full reading journey completion
+Total planned test cases: 36.
 
 ## Continuous Integration
 
-GitHub Actions runs the test suite on pushes
-and pull requests targeting the main branch.
+GitHub Actions executes the browser test suite
+on pushes and pull requests targeting main.
+
+HTML test reports are available as workflow artifacts.
 
 ## Limitations
 
-Automated tests verify application behavior.
-Visual quality, usability, accessibility, and scientific
-validity require additional evaluation.
+Automated tests verify selected application behaviors.
+
+Visual quality, accessibility, usability, cross-browser
+compatibility, and scientific validity require further evaluation.
