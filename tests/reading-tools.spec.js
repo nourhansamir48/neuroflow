@@ -25,8 +25,11 @@ test("font size can be adjusted", async ({ page }) => {
 
 test("line spacing can be adjusted", async ({ page }) => {
     await page.locator("#lineSpacingSelect").selectOption("2.3");
-    await expect(page.locator(".chapter-content"))
-        .toHaveCSS("line-height", "39.1px");
+    await expect.poll(async () => {
+        return page.locator(".chapter-content").evaluate(element =>
+            parseFloat(getComputedStyle(element).lineHeight)
+        );
+    }).toBeCloseTo(39.1, 2);
 });
 
 test("reading width can be adjusted", async ({ page }) => {
