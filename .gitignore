@@ -4,3 +4,7 @@ test-results/
 playwright/.cache/
 .env
 .env.*
+
+.lighthouseci/
+lighthouse-reports/
+dist-audit/
