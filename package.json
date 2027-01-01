@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/nourhansamir48/neuroflow#readme",
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1",
     "http-server": "^14.1.1"
   },
