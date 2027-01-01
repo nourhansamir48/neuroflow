@@ -164,10 +164,9 @@ function renderChapterList() {
     status.textContent = isCompleted ? "✓" : "○";
     status.setAttribute("aria-hidden", "true");
 
-    button.setAttribute(
-      "aria-label",
-      `${chapter.name}, ${isCompleted ? "completed" : "not completed"}`,
-    );
+    status.id = `chapter-status-${index}`;
+status.setAttribute("aria-label", isCompleted ? "Completed" : "Not completed");
+button.setAttribute("aria-describedby", status.id);
 
     if (index === currentChapter) {
       button.classList.add("active");
